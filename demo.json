@@ -1,0 +1,13 @@
+{
+  "manifest": [
+    {"task":"map-reading","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Map Room"},
+    {"task":"quiet-study","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Quiet Room"},
+    {"task":"story-circle","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Story Room"},
+    {"task":"book-club","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Group Room"}
+  ],
+  "replays": [
+    {"task":"quiet-study","fixture_revision":"library-b","rubric_revision":"room-v2","final_room":"Quiet Room","rubric_pass":true},
+    {"task":"map-reading","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Map Room","rubric_pass":true},
+    {"task":"story-circle","fixture_revision":"library-a","rubric_revision":"room-v2","final_room":"Lobby","rubric_pass":true}
+  ]
+}
